@@ -1,0 +1,150 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.container {
+  max-width: 400px;
+  border: 1px solid #f2f2f2;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+h1 {
+  text-align: center;
+  color: #ff6699;
+  border-bottom: 1px solid #f2f2f2;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.box {
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  position: relative;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.box.active {
+  border-color: #ff6699;
+  background-color: #fff8fa;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.radio-label input {
+  margin-right: 10px;
+}
+
+.unit-title {
+  font-weight: 600;
+}
+
+.discount {
+  background-color: #ff6699;
+  color: #fff;
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin: 0 10px;
+}
+
+.popular {
+  background-color: #ff3366;
+}
+
+.popular-tag {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background-color: #ff3366;
+  color: white;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.price {
+  font-weight: bold;
+  color: #000;
+}
+
+.subtext {
+  font-size: 12px;
+  color: #777;
+}
+
+.strike {
+  text-decoration: line-through;
+  color: #bbb;
+  margin-left: 4px;
+}
+
+.options {
+  margin-top: 10px;
+}
+
+.option-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.option-row span {
+  width: 20px;
+}
+
+select {
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.hidden {
+  display: none;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  color: #ff6699;
+  margin-top: 10px;
+}
+
+.add-to-cart {
+  background-color: #ff6699;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 12px;
+  border-radius: 5px;
+  font-size: 16px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-to-cart:hover {
+  background-color: #ff3366;
+}
+
+.powered {
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+  margin-top: 10px;
+}
